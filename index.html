@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10172d">
+<meta name="description" content="Catch The Stars — a small, accessible browser arcade game.">
+<title>Catch The Stars — Final Capstone</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header class="topbar">
+  <div><p class="eyebrow">A LITTLE ARCADE ADVENTURE</p><h1>Catch <span>The Stars</span></h1><p class="tagline">A tiny challenge. A sky full of chances.</p></div>
+  <div class="actions" aria-label="Game settings">
+    <button id="soundBtn" type="button" aria-pressed="true">🔊 Sound: On</button>
+    <button id="motionBtn" type="button" aria-pressed="false">✨ Motion: On</button>
+    <button id="pauseBtn" type="button" disabled>Ⅱ Pause</button>
+  </div>
+</header>
+<section class="game-panel" aria-label="Game">
+  <div class="hud">
+    <div><span>SCORE</span><strong id="score">0</strong></div><div><span>BEST</span><strong id="best">0</strong></div>
+    <div><span>LIVES</span><strong id="lives" aria-label="3 lives">♥ ♥ ♥</strong></div><div><span>LEVEL</span><strong id="level">1</strong></div>
+  </div>
+  <p id="liveStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true">Game ready. Press Start Game to begin.</p>
+  <div id="gameArea" tabindex="0" role="application" aria-label="Catch The Stars game. Use Left and Right Arrow keys or A and D to move the basket. Press Escape to pause.">
+    <div class="sky" aria-hidden="true"></div><div class="moon" aria-hidden="true"></div>
+    <div id="itemsLayer" aria-hidden="true"></div><div id="basket" role="img" aria-label="Player basket">🧺</div>
+    <div id="effectsLayer" aria-hidden="true"></div>
+    <div id="overlay"><div class="overlay-card"><div id="overlayIcon" class="big">🌟</div><p id="overlayEyebrow" class="eyebrow">READY, PLAYER ONE?</p><h2 id="overlayTitle">Catch the Stars!</h2><p id="overlayText">Catch stars, score 300 points to win, and avoid missing three stars.</p><button id="startBtn" class="primary">Start Game →</button><small>Arrow keys / A &amp; D · Touch or drag on mobile</small></div></div>
+  </div>
+  <div class="game-foot"><p>⭐ Catch a star <b>+10 points</b> · Every 100 points advances a level · Reach 300 to win.</p><p class="access-hint">Controls: ← / → or A / D. Press Escape to pause. Touch or drag on mobile. Sound and motion can be turned off.</p></div>
+</section>
+<section class="info-grid">
+  <article class="info-card"><h2>How to play</h2><ul><li>Move the basket to catch falling stars.</li><li>Each caught star earns 10 points.</li><li>Every 100 points increases the level and difficulty.</li><li>Reach 300 points to win; miss 3 stars and the game ends.</li></ul></article>
+  <article class="info-card"><h2>Accessibility &amp; settings</h2><ul><li>Keyboard and touch controls are supported.</li><li>Sound can be switched off at any time.</li><li>Decorative motion can be reduced; system reduced-motion preference is respected.</li><li>Best score and preferences are saved locally in this browser.</li></ul></article>
+</section>
+<section class="info-card credits"><h2>Credits</h2><p>Game concept, code, layout and CSS visuals: VishnuTechWorld. Star and basket visuals use Unicode emoji provided by the device/browser font. Sound effects are synthesized in the browser with the Web Audio API. No third-party image, music or sound files are bundled. System fonts are used; no external font download is required.</p></section>
+<footer>Catch The Stars · Published Game Capstone · Built with HTML, CSS and JavaScript</footer>
+</main><script src="script.js" defer></script>
+</body></html>
